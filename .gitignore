@@ -164,3 +164,28 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# --- user-data guard (Volmarr ecosystem law, 2026-11-26: user data is never committed) ---
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.*
+*secret*
+*.token
+intake.token
+.vault_key
+vault.json.enc
+vault_meta.json
+.kista/
+*.db
+*.sqlite
+*.sqlite3
+chat-logs/
+chat_logs/
+transcripts/
+sessions/
+saves/
